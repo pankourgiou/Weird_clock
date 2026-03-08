@@ -1,0 +1,1 @@
+Another weird clock .html app, of course you will have to copy-paste the code on your Notepad and save file as .html..then double click the file and voila!you have a full working weird but beautiful clock!
